@@ -1,0 +1,6 @@
+25. What are the advantages of inheritance?
+1. Code reusability: Reuse existing code.
+2. Less duplication: Avoid writing the same methods repeatedly.
+3. Maintainability: Common behaviour can be maintained in one place.
+4. Extensibility: Child classes can add new functionality.
+5. Polymorphism: Different child classes can implement common methods differently.

@@ -1,0 +1,35 @@
+# 1. Display all unique departments.
+Ans. Select DISTINCT department from employees
+
+# 2. Display all unique cities.
+Ans. Select DISTINCT city from employees
+
+# 3. Find the top three highest-paid employees.
+Ans. Select name  from employees order by salary DESC limit 3
+
+# 4. Find the two lowest-paid employees.
+Ans. Select *  from employees order by salary limit 2
+
+# 5. Find employees whose department is either IT or HR using IN.
+Ans. Select *  from employees where department in ('HR','IT')
+
+# 6. Find employees whose city is either Delhi or Chandigarh.
+Ans. Select *  from employees where city in ('Delhi','Chandigarh')
+
+# 7. Find employees earning between ₹40,000 and ₹60,000.
+Ans. Select *  from employees where salary between 40000 AND 60000
+
+# 8. Find employees whose names start with the letter A.
+Ans. Select *  from employees where name like 'A%'
+
+# 9. Find employees whose names end with the letter a.
+Ans. Select *  from employees where name like '%a'
+
+# 10. Find employees whose names contain the letter e.
+Ans.Select *  from employees where name like '%e%'
+
+# 11. Find the total number of employees.
+Ans. Select count(*)  from employees 
+
+# 12. Find the minimum, maximum and average salary of all employees.
+Ans. Select Min(Salary),Avg(Salary),Max(Salary)  from employees 

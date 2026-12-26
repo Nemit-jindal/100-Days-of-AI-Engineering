@@ -1,0 +1,13 @@
+20. What is the difference between instance, class and static methods?
+This is an important interview question.
+
+Feature	                 Instance Method	Class Method	Static Method
+Decorator	             None	            @classmethod	@staticmethod
+First parameter	         self	            cls	            None automatically
+Access instance data	 Yes	            Not directly	No automatically
+Access class data	     Yes	            Yes	            No automatically
+Main purpose	         Object operations	Class operations	Utility functions
+Easy way to remember:
+- Instance method → Works with an object.
+- Class method → Works with a class.
+- Static method → Independent utility function inside a class.

@@ -1,0 +1,9 @@
+Class	                            Object
+Blueprint or template	            Instance of a class
+Defines attributes and methods	    Contains actual data
+Defined using class	                Created by calling the class
+Example: Student	                Example: student1
+Think of it this way:
+
+- Class = House design.
+- Object = Actual house built using that design.
