@@ -1,0 +1,7 @@
+NumPy (Numerical Python) is a Python library used for numerical calculations and working with arrays.
+
+Why is it important for AI?
+- Machine learning models process numerical data.
+- Images are represented as numerical arrays.
+- Deep learning frameworks work with tensors.
+- NumPy makes numerical operations efficient.
