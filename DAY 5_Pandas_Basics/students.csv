@@ -1,0 +1,11 @@
+Student_ID,Name,Age,City,Course,Marks,Attendance_Percent,Fees_Paid
+101,Aarav Sharma,20,Delhi,AI,88,94,True
+102,Diya Patel,21,Mumbai,Data Science,92,89,True
+103,Kabir Singh,19,Chandigarh,AI,76,78,False
+104,Ananya Gupta,22,Pune,Python,81,91,True
+105,Ishaan Verma,20,Bengaluru,Data Science,95,97,True
+106,Meera Nair,21,Kochi,AI,84,85,False
+107,Rohan Das,23,Kolkata,Python,69,72,True
+108,Sara Khan,19,Hyderabad,Data Science,90,96,True
+109,Arjun Mehta,22,Jaipur,AI,73,80,False
+110,Priya Iyer,20,Chennai,Python,87,88,True
