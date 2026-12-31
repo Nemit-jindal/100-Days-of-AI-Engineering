@@ -1,0 +1,159 @@
+1. Which keyword is used to define a Python function?
+class
+def
+return
+function
+
+Answer def
+
+2. What does *args collect?
+Keyword arguments
+Multiple positional arguments
+One dictionary
+One list only
+
+Answer Multiple positional arguments
+
+3. What is the purpose of __init__()?
+Delete objects
+Initialize objects
+Create inheritance
+Print objects
+
+Answer Initialize objects
+
+4. Which decorator defines a class method?
+@staticmethod
+@classmethod
+@property
+@method
+
+Answer @classmethod
+
+5. Which OOP concept allows a subclass to redefine a method?
+Encapsulation
+Abstraction
+Overriding
+Composition
+
+Answer Overriding
+
+6. Which SQL clause filters rows before grouping?
+HAVING
+GROUP BY
+WHERE
+ORDER BY
+
+Answer WHERE
+
+7. Which SQL clause filters grouped results?
+WHERE
+HAVING
+SELECT
+JOIN
+
+Answer HAVING
+
+8. Which SQL function calculates average?
+SUM()
+COUNT()
+AVG()
+MAX()
+
+Answer AVG()
+
+9. Which attribute gives NumPy array dimensions?
+size
+shape
+dtype
+ndim
+
+Answer ndim
+
+10. What does axis=0 generally represent in a 2D NumPy aggregation?
+Column-wise aggregation
+Row-wise aggregation
+Flattening
+Sorting
+
+Answer Column-wise aggregation
+
+11. What is broadcasting in NumPy?
+Sending data online
+Operating on compatible different shapes
+Saving arrays
+Sorting arrays
+
+Answer Operating on compatible different shapes
+
+12. Which method reads a CSV file in Pandas?
+read_excel()
+read_csv()
+load_csv()
+open_csv()
+
+Answer read_csv()
+
+13. Which Pandas accessor is used for text operations?
+.dt
+.num
+.str
+.text
+
+Answer .str
+
+14. Which method removes duplicate records?
+duplicated()
+drop_duplicates()
+dropna()
+remove()
+
+Answer drop_duplicates()
+
+15. Which method converts a column into datetime?
+to_numeric()
+astype()
+to_datetime()
+to_date()
+
+Answer to_datetime()
+
+16. Which Pandas operation groups records?
+merge()
+groupby()
+concat()
+map()
+
+Answer groupby()
+
+17. Which function combines DataFrames using a common key?
+concat()
+merge()
+apply()
+groupby()
+
+Answer merge()
+
+18. Which concat argument combines DataFrames column-wise?
+axis=0
+axis=1
+axis=2
+columns=True
+
+Answer axis=1
+
+19. Which method applies a function to a Series?
+apply()
+merge()
+head()
+info()
+
+Answer apply()
+
+20. Which method can map Series values using a dictionary?
+groupby()
+map()
+concat()
+describe()
+
+Answer map()

@@ -1,0 +1,47 @@
+Create an Employees table with:
+- Employee ID
+- Name
+- Department
+- Salary
+
+CREATE TABLE Employees (
+    ID INT PRIMARY KEY,
+    Name VARCHAR(100) NOT NULL,
+    Department VARCHAR(100) NOT NULL,
+    Salary INT NOT NULL
+);
+
+INSERT INTO Employees (ID, Name, Department, Salary) VALUES
+    (1, 'Aman', 'IT', 40000),
+    (2, 'Rahul', 'HR', 30000),
+    (3, 'Priya', 'IT', 50000),
+    (4, 'Neha', 'Sales', 45000),
+    (5, 'Karan', 'HR', 35000);
+
+
+Write these queries:
+1. Display all employees.
+Ans. Select * from Employees
+
+2. Find employees earning above ₹40,000.
+Ans. Select * from Employees where salary>40000
+
+3. Sort employees by salary descending.
+Ans. Select * from Employees order by Salary DESC
+
+4. Calculate average salary.
+Ans. Select AVG(Salary) from Employees 
+
+5. Calculate department-wise average salary.
+Ans. Select Department,AVG(Salary) from Employees group by Department
+
+6. Find departments with average salary above ₹35,000.
+Ans. Select Department,AVG(Salary) from Employees
+where Salary>35000
+group by Department 
+
+7. Find the highest salary.
+Ans. Select Max(Salary) from Employees 
+
+8. Count employees in each department.
+Ans. Select Department,count(*) from Employees group by Department
